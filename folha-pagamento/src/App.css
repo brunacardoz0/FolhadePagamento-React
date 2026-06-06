@@ -1,0 +1,135 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #bebebe;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+
+h1 {
+  text-align: center;
+  margin-top: 5px;
+  margin-bottom: 40px;
+  font-size: 40px;
+  color: #333;
+}
+
+.menu-card {
+  background: #9dc4e4;
+  border-radius: 16px;
+  padding: 25px;
+  margin-bottom: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 30px;
+  font-weight: bold;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+  transition: 0.2s;
+}
+.menu-card:hover {
+  transform: translateY(-2px);
+}
+
+.menu-card button {
+  background: #2784ef;
+  border: none;
+  width: 65px;
+  height: 65px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 24px;
+  transition: 0.2s;
+}
+.menu-card button:hover {
+  transform: scale(1.08);
+}
+
+
+.form-container {
+  background: rgb(200, 219, 248);
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+}
+
+.form-container button {
+  background: #2784ef;
+  color: rgb(0, 0, 0);
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.funcionario-card {
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 15px;
+  margin-top: 10px;
+}
+
+.tabela-funcionarios {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background: white;
+}
+
+.tabela-funcionarios th {
+  background: #2784ef;
+  color: white;
+  padding: 12px;
+}
+
+.tabela-funcionarios td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+.tabela-funcionarios tr:hover {
+  background: #d6d5d5;
+}
+
+.tabela-funcionarios button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  margin-top: 5px;
+  box-sizing: border-box;
+  font-size: 16px;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  background-color: #2784ef;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+hr{
+  margin-top: 5px;
+  margin-bottom: 5px;
+}
